@@ -1,7 +1,8 @@
 {
   "user": {
     "username": "Yoselin Natalia Cardona Serna",
-    "profileImage": "https://es.pinterest.com/pin/719168634271046071/",
+    "profileImage": "https://lh3.googleusercontent.com/d/1BArOYyb9WFchib00yPGbG3zRXg4NzG3P",
+    "socialNetwork": "other",
     "socialLink": "@NataliaC"
   },
   "topics": [
@@ -19,7 +20,7 @@
           "answer": "however,"
         },
         {
-          "question": "We should deploy the hotfix tonight _____ the system experiences more downtime.",
+          "question": "We should deploy the hot fix tonight _____ the system experiences more downtime.",
           "options": [
             "before",
             "whereas",
